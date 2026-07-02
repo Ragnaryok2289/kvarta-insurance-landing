@@ -1,0 +1,22 @@
+
+> kvarta-insurance-landing@1.0.0 dev
+> next dev --hostname 127.0.0.1 --port 3005
+
+   ▲ Next.js 15.5.20
+   - Local:        http://127.0.0.1:3005
+   - Network:      http://127.0.0.1:3005
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 2.5s
+ ○ Compiling /api/lead ...
+ ✓ Compiled /api/lead in 573ms (299 modules)
+[lead] route reached
+[lead] telegram credentials { hasToken: true, hasChatId: true }
+[lead] node fetch failed, trying fallback {
+  message: 'fetch failed',
+  cause: 'ConnectTimeoutError: Connect Timeout Error (attempted address: api.telegram.org:443, timeout: 10000ms)',
+  fallback: 'powershell'
+}
+[lead] telegram status code 200
+ POST /api/lead 200 in 12639ms
